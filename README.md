@@ -8,6 +8,18 @@
 APS(Advanced Planning and Scheduling, 高级计划与排程)是一种用于优化和管理制造、物流和其他复杂运营过程的系统。它旨在通过综合考虑多种因素和约束条件，生成高效、可行的计划和排程，从而提高企业的运营效率和资源利用率
 
 # OpenAPS
+
+## OpenAPS 项目维护说明
+
+OpenAPS 是 DecisioWorks 的早期工程名称和历史验证项目。
+
+随着项目架构、数据接口、能力编排、授权体系与研究版发行链路逐步成型，后续项目将统一以 **DecisioWorks** 名称继续维护。
+
+当前维护仓库：
+
+- DecisioWorks：<https://github.com/qiaoyx-or/DecisioWorks>
+- Product Documentation & Technical Guides：<https://github.com/qiaoyx-or/DecisioWorks/wiki>
+  
 ## 项目目标
 
 <ol>
